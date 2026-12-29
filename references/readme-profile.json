@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 108｜New Folk Paper-Cut Journal: rebuilds the key subject, outline and pose of a photo as a contemporary folk-art paper-cut collage — silhouettes, flat colour pieces, carved lines and positive and negative shapes that look like separate sheets of coloured paper, slightly naive, symbolic and geometric, a small seal-like main motif set off-centre or near an edge inside large off-white paper space, screen-print grain, slight misregistration and faded ink with visible paper fibre, two to four distinct colours taken from the photo, and a few small notes such as a short title, number or colour reference in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-108 or asks for folk-art paper-cut, screen-print collage or seal-like minimalist illustration from a photo.",
+  "skill_description": "XXD Panel 108｜Hand-Cut Paper · Screenprint Overprint · Modern Folk Print: rebuilds the key subject, outline and pose of a photo as a contemporary folk-art paper-cut collage — silhouettes, flat colour pieces, carved lines and positive and negative shapes that look like separate sheets of coloured paper, slightly naive, symbolic and geometric, a small seal-like main motif set off-centre or near an edge inside large off-white paper space, screen-print grain, slight misregistration and faded ink with visible paper fibre, two to four distinct colours taken from the photo, and a few small notes such as a short title, number or colour reference in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-108 or asks for folk-art paper-cut, screen-print collage or seal-like minimalist illustration from a photo. Formerly New Folk Paper-Cut Journal.",
   "short_description": "手剪彩纸块·套色丝网印·新派年画：把照片剪成章印般的小块彩纸拼贴，带版画颗粒和大片留白",
   "zh-CN": {
     "name": "手剪彩纸块·套色丝网印·新派年画",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "New Folk Paper-Cut Journal",
+    "name": "Hand-Cut Paper · Screenprint Overprint · Modern Folk Print",
+    "old_name": "New Folk Paper-Cut Journal",
+    "open": "A few hand-cut paper shapes, with flecks of ink missing, sit on rough paper. Large serif lettering fills the upper left, while a broad stretch of the background stays empty.",
+    "points": [
+      {
+        "title": "White sun becomes a red seal",
+        "text": "On the sailboat picture, a vermilion circle sits high on the right. The glaring white sun has become a grainy red disc, no longer glowing. It reads as a red print on paper, picking up the narrow red strip on the hull and the red seal at the lower right.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "One side packed, one side for type",
+        "text": "On the picture of the person by the wall, the dark shapes gather on the right so the layout can breathe. A brown coat and black clothes overlap there, while the stone wall turns into scattered pieces of pale brown-grey paper. A whole strip on the left stays clear for type, so the person and the title don't compete.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "How do you keep flat colour shapes from looking like vector art? Let them slip a little. When the colours fall slightly out of register, a few flecks of ink go missing and a thread of white paper shows at the edge, the eye reads it as a handmade print. Too precise, and it looks pulled straight from a computer.",
+    "trick_prompt": "Rough-fibre ivory paper background; break the subject into separate coloured paper collage shapes with a hand-cut feel; extract 2–4 bright colours from the source image, add screenprint ink-loss grain and slight registration drift, leave generous negative space, and place a small amount of short text lightly near the edges.",
+    "when": "Choose a photo with a clean outline and clear main colours: a vintage car, a sailboat at sea, a person leaning against a wall, or a cup of coffee on a table.",
     "tagline": "Cuts the most recognisable shapes of a photo into a quiet, folk-flavoured coloured-paper collage.",
     "look": "The subject is summed up as silhouettes, colour pieces, carved lines and positive and negative shapes, like separate sheets of coloured paper cut out and reassembled, a little naive, symbolic and geometric. It is kept small, like a seal mark, set off to one side, against an edge or partly cropped, inside wide off-white paper space with very few supporting elements. Edges show hand-cut wobble, slight misregistration, faded ink and print grain, with paper fibre visible. Only two to four colours from the photo are used, distinct but restrained. Text is small and light, such as a short title, a number or a colour reference, set in the whitespace or a corner, in any language.",
     "traits": ["Folk paper-cut collage", "Symbolic outlines", "Print grain", "Two to four photo colours", "Seal-like motif", "Wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "新民藝切り絵誌",
-    "tagline": "写真のいちばんわかりやすい形を、静かで民藝の味わいのある色紙の切り絵コラージュにします。",
+    "name": "手切り紙片・シルクスクリーンの重ね刷り・現代風の年画",
+    "old_name": "新民藝切り絵誌",
+    "open": "インクの粒がかすかに残る手切りの紙片を、ざらりとした紙の上に組み合わせます。左上には大きなセリフ体の文字、背景には広い余白があります。",
+    "points": [
+      {
+        "title": "白い太陽が朱色の丸印に",
+        "text": "帆船の絵では、右側の上部に朱色の太陽がひとつあります。まぶしい白い太陽は、インクの粒が残る赤い丸になり、もう光を放ちません。紙に押された印のように見え、船底の細い赤い縁と右下の赤い印とで、色がひとまとまりになります。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "濃い色を片側に集め、文字の余白をつくる",
+        "text": "壁にもたれる人の絵では、濃い色を右側に集めることで、画面が詰まって見えません。茶色のコートと黒い服が右側で重なり、石壁は、薄い茶色や灰色の紙片がずれながら並ぶ形に置き換わっています。左端には文字を置くための帯状の余白があり、人物と文字がぶつかりません。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "平らな色面をベクター画像のように見せないには、少しずれをつけます。色がぴたりと合わないところや、インクの欠け、縁にのぞく紙の白があると、手で刷ったように見えます。きれいに合いすぎると、コンピューター上で動かした図形のようです。",
+    "trick_prompt": "繊維の見える生成りの紙を背景に、モチーフを独立した色紙のパーツに分け、手で切ったような形にする。元画像から明るい色を2〜4色選び、シルクスクリーンの重ね刷りによるインクの粒や、わずかな版ずれを加える。広い余白を残し、隅に短い文字を少しだけ置く。",
+    "when": "輪郭がはっきりしていて、主な色が分かりやすい写真に向いています。クラシックカー、海の帆船、壁にもたれる人、テーブルのコーヒーカップなどです。",
+    "tagline": "写真のいちばん見分けやすい形を切り出し、静かで民芸の趣がある色紙を使ったコラージュに仕立てます。",
     "look": "主役はシルエット、色面、彫り線、図と地の形にまとめられ、一枚ずつ切った色紙を組み直したように見えます。形は少し素朴で、記号的、幾何学的です。主役は印章のように小さく、片側に寄せたり、端に沿わせたり、一部を切ったりして、まわりは生成りの紙色の広い余白、添える要素はごくわずかです。色面の縁には手で切った揺れ、わずかな版ずれ、インクのかすれ、版画の粒子があり、紙の繊維も見えます。色は写真から取った二〜四色だけで、はっきりしつつも控えめです。文字は小さく軽く、短いタイトル、番号、色の表記などが余白や隅に置かれ、言語は自由です。",
-    "traits": ["民藝の切り絵コラージュ", "記号的な輪郭", "版画の粒子", "写真から二〜四色", "印章のような主役", "広い余白"],
+    "traits": ["民芸風の切り紙コラージュ", "記号的な輪郭", "版画のざらつき", "2〜4色の配色", "印章のようなモチーフ", "広い余白"],
     "good": [
       "輪郭がはっきりして一枚のシルエットに切れる主役：一羽の鳥、一枝の花、塔、猫",
       "文化や土地の味わいのある物や建物：提灯、急須、鳥居や牌楼、古い家",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "신민예 종이 오리기 기록",
-    "tagline": "사진에서 가장 알아보기 쉬운 형태를 고요하고 민예 맛이 나는 색종이 콜라주로 오려 냅니다.",
+    "name": "손으로 오린 종이 · 실크스크린 오버프린트 · 현대식 세화",
+    "old_name": "신민예 종이 오리기 기록",
+    "open": "잉크가 점점이 벗겨진 듯한 질감의 색종이 조각 몇 장을 거친 종이 위에 붙였어요. 왼쪽 위에는 큰 세리프체 글자를 배치하고, 바탕은 넓게 비워 뒀어요.",
+    "points": [
+      {
+        "title": "흰 태양이 붉은 원형 인쇄 자국으로",
+        "text": "범선 그림에서는 오른쪽에서 약간 위쪽에 주홍색 덩어리 하나가 보여요. 눈부신 흰 태양은 알갱이가 보이는 붉은 원으로 바뀌어 더는 빛나지 않아요. 종이 위에 찍힌 붉은 인쇄물처럼 보여요. 배 밑의 가느다란 붉은 선과 오른쪽 아래 붉은 도장까지 한 세트처럼 어울려요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "한쪽은 꽉 채우고, 한쪽은 글자 자리",
+        "text": "벽에 기대 있는 사람 그림에서는 짙은 색을 오른쪽에 모아 답답하지 않게 했어요. 갈색 코트에 검은 상의와 바지를 입은 모습이 오른쪽에 촘촘히 겹치고, 돌벽은 어긋나게 놓인 옅은 회갈색 종이 조각 몇 개로 바뀌었어요. 포스터 면의 왼쪽은 글자를 넣도록 길게 비워 사람과 제목이 서로 부딪히지 않아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "평면적인 색을 어떻게 써야 벡터 그림처럼 보이지 않을까요? 살짝 어긋나게 해 보세요. 색이 조금씩 어긋나고 잉크가 몇 군데 빠지며 가장자리에 종이의 흰색이 살짝 드러나면 손으로 찍은 인쇄물처럼 보여요. 너무 정확히 맞으면 컴퓨터에서 끌어다 놓은 것처럼 보여요.",
+    "trick_prompt": "거친 섬유가 보이는 미색 종이 바탕, 대상을 독립된 색종이 콜라주 조각으로 나누고 손으로 오린 느낌을 더하기; 원본에서 2~4가지 선명한 색면을 뽑아 잉크가 빠진 흔적과 실크스크린 오버프린트에서 생긴 가벼운 어긋남을 더하기, 넓은 여백, 모서리에 짧은 글을 조금만 배치하기.",
+    "when": "윤곽이 또렷하고 주조색이 분명한 사진에 써 보세요. 오래된 자동차, 바다 위의 범선, 벽에 기대 선 사람, 또는 탁자 위 커피 한 잔이 잘 어울려요.",
+    "tagline": "사진에서 가장 알아보기 쉬운 형태를 골라 조용한 민예풍 색종이 콜라주로 오려 붙여요.",
     "look": "주인공은 실루엣, 색면, 새긴 선, 양형과 음형으로 요약되어, 한 장씩 오린 색종이를 다시 붙인 것처럼 보입니다. 형태는 조금 서툴고 기호적이며 기하학적입니다. 주인공은 도장처럼 작게, 한쪽으로 비키거나 가장자리에 붙거나 일부가 잘린 채 놓이고, 주위는 미색 종이의 넓은 여백이며 곁들이는 요소는 아주 적습니다. 색면 가장자리에는 손으로 오린 흔들림, 살짝 어긋난 인쇄, 바랜 잉크, 판화 입자가 있고 종이 섬유가 보입니다. 색은 사진에서 가져온 두 가지에서 네 가지뿐이며 선명하지만 절제되어 있습니다. 글자는 작고 가벼우며, 짧은 제목, 번호, 색상 표기 등이 여백이나 모서리에 놓이고 언어는 자유입니다.",
-    "traits": ["민예 종이 오리기 콜라주", "상징적 윤곽", "판화 입자", "사진에서 2–4색", "도장 같은 주인공", "넓은 여백"],
+    "traits": ["민예 느낌의 종이 오리기 콜라주", "기호적으로 단순화한 윤곽", "판화 질감", "2~4가지 색 골라 쓰기", "도장 같은 중심 이미지", "넓은 여백"],
     "good": [
       "윤곽이 뚜렷해 실루엣 하나로 오릴 수 있는 주인공: 새 한 마리, 꽃가지, 탑, 고양이",
       "문화나 지역의 맛이 있는 사물과 건물: 등롱, 찻주전자, 패루, 옛집",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "سجل القصّ الورقي للفن الشعبي الجديد",
-    "tagline": "يقص أوضح أشكال الصورة كولاجاً هادئاً من الورق الملون بنكهة الفن الشعبي.",
+    "name": "ورق مقصوص يدوياً · طباعة شاشة متراكبة · مطبوعة شعبية حديثة",
+    "old_name": "سجل القصّ الورقي للفن الشعبي الجديد",
+    "open": "قصاصات ورقية ملوّنة، مقصوصة يدوياً وتتناثر عليها حبيبات حبر، تتجمّع فوق ورق خشن. في الزاوية العلوية اليسرى كلمات بحجم كبير بخط ذي زوائد، وتبقى مساحة واسعة من الخلفية مكشوفة.",
+    "points": [
+      {
+        "title": "شمس بيضاء صارت ختماً أحمر",
+        "text": "في ملصق السفينة الشراعية، تظهر بقعة بلون أحمر زنجفري إلى أعلى اليمين قليلاً. تحوّلت الشمس البيضاء الساطعة إلى دائرة حمراء محبّبة، وفقدت وهجها. صارت كختم على الورق، تنسجم مع الحافة الحمراء الرفيعة أسفل السفينة والختم الأحمر في أسفل اليمين.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "ازدحام على جانب ومساحة للكلمات",
+        "text": "في صورة الشخص قرب الجدار، تتجمع الألوان الداكنة في اليمين كي لا يبدو التكوين مكتظاً. يتراكب المعطف البني والملابس السوداء للشخص بكثافة في الجهة اليمنى، ويتحوّل الجدار الحجري إلى قصاصات ورقية بنية رمادية فاتحة، متفاوتة المواضع. يبقى شريط كامل فارغاً في أقصى اليسار للكلمات، فلا يتزاحم الشخص مع العنوان «Same Walls Different Thoughts».",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "كيف نرسم المساحات المسطحة كي لا تبدو كأنها صورة متجهة؟ نترك فيها أخطاء صغيرة. حين لا تتطابق الألوان تماماً، ويتساقط قليل من الحبر، وتظهر حافة رفيعة من بياض الورق عند الأطراف، تتعرّف العين إليها على أنها طباعة يدوية. أما التطابق التام فيجعلها تبدو كأنها مرسومة ببرنامج على الحاسوب.",
+    "trick_prompt": "خلفية من ورق عاجي ذي ألياف خشنة، قسّم العنصر الرئيسي إلى قصاصات ورقية ملوّنة مستقلة بملمس قصّ يدوي. استخرج من الصورة الأصلية كتلتين إلى أربع كتل لونية زاهية، وأضف حبيبات ناتجة عن فقدان الحبر واختلافاً طفيفاً في محاذاة طبقات الطباعة المتراكبة بالشاشة الحريرية. اترك مساحة فارغة واسعة، وضع قليلاً من الكلمات القصيرة عند الحواف.",
+    "when": "اختر صوراً ذات حدود واضحة وألوانها الغالبة واضحة: سيارة قديمة، أو سفينة شراعية في البحر، أو شخصاً قرب جدار، أو فنجان قهوة على طاولة.",
+    "tagline": "يحوّل أوضح أشكال الصورة إلى كولاج هادئ من قصاصات الورق الملوّن بطابع الفن الشعبي.",
     "look": "يُلخَّص العنصر في ظلال ومساحات لونية وخطوط محفورة وأشكال موجبة وسالبة، كأنها أوراق ملونة منفصلة قُصّت ثم أُعيد تجميعها، بشيء من السذاجة والرمزية والهندسة. يبقى العنصر صغيراً كبصمة ختم، منزاحاً إلى جانب أو ملاصقاً لحافة أو مقصوصاً جزئياً، وسط فراغ ورقي واسع بلون أبيض مائل إلى الكريمي مع عناصر مساندة قليلة جداً. تُظهر الحواف ارتجاف القص اليدوي وانزياحاً طباعياً خفيفاً وحبراً باهتاً وحبيبات الطباعة، مع ألياف الورق الظاهرة. لا تُستعمل إلا لونان إلى أربعة من الصورة، واضحة لكنها متحفظة. النص صغير خفيف، كعنوان قصير أو رقم أو إشارة لونية، في الفراغ أو في زاوية، وبأي لغة.",
-    "traits": ["كولاج قصّ ورقي شعبي", "محيطات رمزية", "حبيبات الطباعة", "لونان إلى أربعة من الصورة", "عنصر كبصمة ختم", "فراغ واسع"],
+    "traits": ["كولاج قصاصات ورقية بفن شعبي", "حدود مختزلة رمزياً", "حبيبات الطباعة", "لونان إلى أربعة من الصورة", "عنصر رئيسي بطابع الختم", "مساحة واسعة فارغة"],
     "good": [
       "عناصر ذات محيط قوي يمكن قصها ظلاً واحداً: طائر، غصن زهر، باغودا، قطة",
       "أشياء ومبانٍ ذات طابع ثقافي أو محلي: فوانيس، إبريق شاي، بوابة تذكارية، بيت قديم",

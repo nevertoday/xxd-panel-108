@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 108｜New Folk Paper-Cut Journal
+# XXD Panel 108｜Hand-Cut Paper · Screenprint Overprint · Modern Folk Print
 
 **Cuts the most recognisable shapes of a photo into a quiet, folk-flavoured coloured-paper collage.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A few hand-cut paper shapes, with flecks of ink missing, sit on rough paper. Large serif lettering fills the upper left, while a broad stretch of the background stays empty.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="White sun becomes a red seal"><br><strong>White sun becomes a red seal</strong><br>On the sailboat picture, a vermilion circle sits high on the right. The glaring white sun has become a grainy red disc, no longer glowing. It reads as a red print on paper, picking up the narrow red strip on the hull and the red seal at the lower right.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="One side packed, one side for type"><br><strong>One side packed, one side for type</strong><br>On the picture of the person by the wall, the dark shapes gather on the right so the layout can breathe. A brown coat and black clothes overlap there, while the stone wall turns into scattered pieces of pale brown-grey paper. A whole strip on the left stays clear for type, so the person and the title don't compete.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you keep flat colour shapes from looking like vector art? Let them slip a little. When the colours fall slightly out of register, a few flecks of ink go missing and a thread of white paper shows at the edge, the eye reads it as a handmade print. Too precise, and it looks pulled straight from a computer.
+
+Copy this line:
+
+> Rough-fibre ivory paper background; break the subject into separate coloured paper collage shapes with a hand-cut feel; extract 2–4 bright colours from the source image, add screenprint ink-loss grain and slight registration drift, leave generous negative space, and place a small amount of short text lightly near the edges.
+
+**When to use it:** Choose a photo with a clean outline and clear main colours: a vintage car, a sailboat at sea, a person leaning against a wall, or a cup of coffee on a table.
+
+**Formerly:** New Folk Paper-Cut Journal<br>**Keywords:** Folk paper-cut collage · Symbolic outlines · Print grain · Two to four photo colours · Seal-like motif · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 108 prompt.
 
-- **What it looks like:** The subject is summed up as silhouettes, colour pieces, carved lines and positive and negative shapes, like separate sheets of coloured paper cut out and reassembled, a little naive, symbolic and geometric. It is kept small, like a seal mark, set off to one side, against an edge or partly cropped, inside wide off-white paper space with very few supporting elements. Edges show hand-cut wobble, slight misregistration, faded ink and print grain, with paper fibre visible. Only two to four colours from the photo are used, distinct but restrained. Text is small and light, such as a short title, a number or a colour reference, set in the whitespace or a corner, in any language.
-- **Keywords:** Folk paper-cut collage · Symbolic outlines · Print grain · Two to four photo colours · Seal-like motif · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-108"
   short_description: "手剪彩纸块·套色丝网印·新派年画：把照片剪成章印般的小块彩纸拼贴，带版画颗粒和大片留白"
-  default_prompt: "Use $xxd-panel-108 to turn my photo into New Folk Paper-Cut Journal artwork."
+  default_prompt: "Use $xxd-panel-108 to turn my photo into Hand-Cut Paper artwork."
 
 policy:
   allow_implicit_invocation: true
